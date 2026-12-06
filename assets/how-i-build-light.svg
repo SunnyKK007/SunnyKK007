@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="230" viewBox="0 0 1200 230" role="img" aria-label="How I build: user problem, ship small, test honestly, scale up">
+  
+  <defs>
+    <linearGradient id="gw" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7C3AED"/><stop offset="0.5" stop-color="#0E7490"/><stop offset="1" stop-color="#7C3AED"/>
+      <animate attributeName="x1" values="0;-1;0" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1;0;1" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="bgw" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/><stop offset="1" stop-color="#F5F3FF"/>
+    </linearGradient>
+    <pattern id="gridw" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#D0D7DE" stroke-width="0.6"/>
+    </pattern>
+    <filter id="blurw" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="40"/></filter>
+    <filter id="softw" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="3"/></filter>
+  </defs>
+  <rect width="1200" height="230" rx="18" fill="#F6F8FA"/>
+  <circle cx="545" cy="132" r="2.1" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="7.8s" begin="3.0s" repeatCount="indefinite"/><animate attributeName="cy" values="132;81" dur="7.8s" begin="3.0s" repeatCount="indefinite"/></circle><circle cx="234" cy="122" r="1.7" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="9.8s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="cy" values="122;84" dur="9.8s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="125" cy="182" r="1.8" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="5.3s" begin="5.9s" repeatCount="indefinite"/><animate attributeName="cy" values="182;114" dur="5.3s" begin="5.9s" repeatCount="indefinite"/></circle><circle cx="779" cy="143" r="1.0" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="5.1s" begin="3.2s" repeatCount="indefinite"/><animate attributeName="cy" values="143;115" dur="5.1s" begin="3.2s" repeatCount="indefinite"/></circle><circle cx="241" cy="68" r="0.8" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="7.8s" begin="2.6s" repeatCount="indefinite"/><animate attributeName="cy" values="68;5" dur="7.8s" begin="2.6s" repeatCount="indefinite"/></circle><circle cx="622" cy="148" r="1.5" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="9.0s" begin="2.7s" repeatCount="indefinite"/><animate attributeName="cy" values="148;111" dur="9.0s" begin="2.7s" repeatCount="indefinite"/></circle><circle cx="1177" cy="219" r="2.0" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="9.2s" begin="1.9s" repeatCount="indefinite"/><animate attributeName="cy" values="219;184" dur="9.2s" begin="1.9s" repeatCount="indefinite"/></circle><circle cx="355" cy="34" r="1.9" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="7.4s" begin="5.1s" repeatCount="indefinite"/><animate attributeName="cy" values="34;-8" dur="7.4s" begin="5.1s" repeatCount="indefinite"/></circle><circle cx="1131" cy="189" r="0.8" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="6.3s" begin="5.5s" repeatCount="indefinite"/><animate attributeName="cy" values="189;143" dur="6.3s" begin="5.5s" repeatCount="indefinite"/></circle><circle cx="1157" cy="99" r="0.9" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="8.8s" begin="4.7s" repeatCount="indefinite"/><animate attributeName="cy" values="99;62" dur="8.8s" begin="4.7s" repeatCount="indefinite"/></circle><circle cx="121" cy="87" r="2.1" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="9.5s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="cy" values="87;50" dur="9.5s" begin="0.7s" repeatCount="indefinite"/></circle><circle cx="137" cy="32" r="1.9" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="6.1s" begin="3.4s" repeatCount="indefinite"/><animate attributeName="cy" values="32;-13" dur="6.1s" begin="3.4s" repeatCount="indefinite"/></circle><circle cx="241" cy="166" r="1.0" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="8.9s" begin="0.7s" repeatCount="indefinite"/><animate attributeName="cy" values="166;122" dur="8.9s" begin="0.7s" repeatCount="indefinite"/></circle><circle cx="267" cy="74" r="2.2" fill="#7C3AED" opacity="0"><animate attributeName="opacity" values="0;0.35;0" dur="9.8s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="cy" values="74;9" dur="9.8s" begin="1.8s" repeatCount="indefinite"/></circle>
+  
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.0s" dur="0.7s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 16" to="0 0" begin="0.0s" dur="0.7s" fill="freeze"/>
+    <rect x="30" y="30" width="240" height="150" rx="16" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+    <rect x="30" y="30" width="240" height="150" rx="16" fill="#7C3AED" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.1;0;0" keyTimes="0;0.0;0.08;0.2;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="52" y="71" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#0E7490">01</text>
+    <text x="52" y="113" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#1F2328">User problem</text>
+    <text x="52" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#59636E">Find the real pain</text>
+    <rect x="30" y="30" width="240" height="150" rx="16" fill="none" stroke="#7C3AED" stroke-width="2.5" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.95;0;0" keyTimes="0;0.0;0.08;0.2;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <line x1="278" y1="105" x2="322" y2="105" stroke="#0E7490" stroke-width="3" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/>
+  </line>
+  <path d="M318 97 L328 105 L318 113" fill="none" stroke="#0E7490" stroke-width="3"/>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.35s" dur="0.7s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 16" to="0 0" begin="0.35s" dur="0.7s" fill="freeze"/>
+    <rect x="330" y="30" width="240" height="150" rx="16" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+    <rect x="330" y="30" width="240" height="150" rx="16" fill="#7C3AED" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.1;0;0" keyTimes="0;0.25;0.33;0.45;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="352" y="71" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#0E7490">02</text>
+    <text x="352" y="113" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#1F2328">Ship small</text>
+    <text x="352" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#59636E">Rules first, fast</text>
+    <rect x="330" y="30" width="240" height="150" rx="16" fill="none" stroke="#7C3AED" stroke-width="2.5" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.95;0;0" keyTimes="0;0.25;0.33;0.45;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <line x1="578" y1="105" x2="622" y2="105" stroke="#0E7490" stroke-width="3" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/>
+  </line>
+  <path d="M618 97 L628 105 L618 113" fill="none" stroke="#0E7490" stroke-width="3"/>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="0.7s" dur="0.7s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 16" to="0 0" begin="0.7s" dur="0.7s" fill="freeze"/>
+    <rect x="630" y="30" width="240" height="150" rx="16" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+    <rect x="630" y="30" width="240" height="150" rx="16" fill="#7C3AED" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.1;0;0" keyTimes="0;0.5;0.58;0.7;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="652" y="71" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#0E7490">03</text>
+    <text x="652" y="113" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#1F2328">Test honestly</text>
+    <text x="652" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#59636E">Unseen data only</text>
+    <rect x="630" y="30" width="240" height="150" rx="16" fill="none" stroke="#7C3AED" stroke-width="2.5" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.95;0;0" keyTimes="0;0.5;0.58;0.7;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <line x1="878" y1="105" x2="922" y2="105" stroke="#0E7490" stroke-width="3" stroke-dasharray="6 6">
+    <animate attributeName="stroke-dashoffset" from="24" to="0" dur="1s" repeatCount="indefinite"/>
+  </line>
+  <path d="M918 97 L928 105 L918 113" fill="none" stroke="#0E7490" stroke-width="3"/>
+  <g opacity="0"><animate attributeName="opacity" from="0" to="1" begin="1.0499999999999998s" dur="0.7s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 16" to="0 0" begin="1.0499999999999998s" dur="0.7s" fill="freeze"/>
+    <rect x="930" y="30" width="240" height="150" rx="16" fill="#FFFFFF" stroke="#D0D7DE" stroke-width="1.5"/>
+    <rect x="930" y="30" width="240" height="150" rx="16" fill="#7C3AED" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.1;0;0" keyTimes="0;0.75;0.83;0.95;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+    <text x="952" y="71" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#0E7490">04</text>
+    <text x="952" y="113" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="29" font-weight="700" fill="#1F2328">Scale up</text>
+    <text x="952" y="149" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" fill="#59636E">Models where they help</text>
+    <rect x="930" y="30" width="240" height="150" rx="16" fill="none" stroke="#7C3AED" stroke-width="2.5" opacity="0">
+      <animate attributeName="opacity" values="0;0;0.95;0;0" keyTimes="0;0.75;0.83;0.95;1" dur="6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+  <path d="M50 205 H1150" stroke="#D0D7DE" stroke-width="3" stroke-linecap="round"/>
+  <path d="M50 205 H1150" stroke="url(#gw)" stroke-width="3" stroke-linecap="round" stroke-dasharray="1100" stroke-dashoffset="1100">
+    <animate attributeName="stroke-dashoffset" values="1100;0;0" keyTimes="0;0.9;1" dur="6s" repeatCount="indefinite"/>
+  </path>
+  <circle r="9" fill="#7C3AED" opacity="0.35" filter="url(#softw)"><animateMotion path="M50 205 H1150" dur="6s" keyPoints="0;1;1" keyTimes="0;0.9;1" calcMode="linear" repeatCount="indefinite"/></circle>
+  <circle r="5" fill="#7C3AED"><animateMotion path="M50 205 H1150" dur="6s" keyPoints="0;1;1" keyTimes="0;0.9;1" calcMode="linear" repeatCount="indefinite"/></circle>
+</svg>

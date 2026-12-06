@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="282" viewBox="0 0 580 282" role="img" aria-label="Microdrama Toolkit: 3 live AI tools for video teams: continuity checker, promo finder and a legal assistant">
+  <defs>
+    <linearGradient id="bkuku" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#8B5CF6" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bdkuku" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8B5CF6"/><stop offset="0.35" stop-color="#1F2937"/>
+      <stop offset="0.65" stop-color="#1F2937"/><stop offset="1" stop-color="#8B5CF6"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 0.5 0.5;360 0.5 0.5" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shkuku" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.1"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clkuku"><rect x="1" y="1" width="578" height="280" rx="18"/></clipPath>
+  </defs>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.0s" dur="0.8s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 18" to="0 0" begin="0.0s" dur="0.8s" fill="freeze"/>
+    <rect x="1.5" y="1.5" width="577" height="279" rx="18" fill="#0B0F17"/>
+    <rect x="1.5" y="1.5" width="577" height="279" rx="18" fill="url(#bkuku)" opacity="0.12"/>
+    <g clip-path="url(#clkuku)">
+      <circle cx="397" cy="42" r="1.3" fill="#8B5CF6" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="5.0s" begin="3.5s" repeatCount="indefinite"/><animate attributeName="cy" values="42;2" dur="5.0s" begin="3.5s" repeatCount="indefinite"/></circle><circle cx="547" cy="42" r="1.8" fill="#8B5CF6" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="9.7s" begin="5.8s" repeatCount="indefinite"/><animate attributeName="cy" values="42;2" dur="9.7s" begin="5.8s" repeatCount="indefinite"/></circle><circle cx="502" cy="84" r="2.3" fill="#8B5CF6" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="7.8s" begin="1.8s" repeatCount="indefinite"/><animate attributeName="cy" values="84;34" dur="7.8s" begin="1.8s" repeatCount="indefinite"/></circle><circle cx="563" cy="98" r="1.4" fill="#8B5CF6" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="10.9s" begin="3.2s" repeatCount="indefinite"/><animate attributeName="cy" values="98;45" dur="10.9s" begin="3.2s" repeatCount="indefinite"/></circle><circle cx="535" cy="159" r="2.4" fill="#8B5CF6" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="5.0s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="cy" values="159;126" dur="5.0s" begin="2.1s" repeatCount="indefinite"/></circle><circle cx="521" cy="150" r="0.8" fill="#8B5CF6" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="9.2s" begin="5.3s" repeatCount="indefinite"/><animate attributeName="cy" values="150;117" dur="9.2s" begin="5.3s" repeatCount="indefinite"/></circle><circle cx="550" cy="48" r="2.4" fill="#8B5CF6" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="8.8s" begin="2.4s" repeatCount="indefinite"/><animate attributeName="cy" values="48;-11" dur="8.8s" begin="2.4s" repeatCount="indefinite"/></circle><circle cx="563" cy="88" r="0.8" fill="#8B5CF6" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="5.1s" begin="3.1s" repeatCount="indefinite"/><animate attributeName="cy" values="88;46" dur="5.1s" begin="3.1s" repeatCount="indefinite"/></circle>
+      <rect x="-200" y="-40" width="140" height="362" fill="url(#shkuku)" transform="skewX(-20)">
+        <animate attributeName="x" values="-200;-200;780" keyTimes="0;0.6;1" dur="5s" begin="1.0s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <rect x="1.5" y="1.5" width="577" height="279" rx="18" fill="none" stroke="url(#bdkuku)" stroke-width="2.5"/>
+    <circle cx="42" cy="50" r="6" fill="none" stroke="#8B5CF6" stroke-width="2">
+      <animate attributeName="r" values="6;18" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="42" cy="50" r="7" fill="#8B5CF6"/>
+    <text x="68" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#F3F4F6">Microdrama Toolkit</text>
+    <text x="28" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#9CA3AF">3 live AI tools for video teams: continuity</text><text x="28" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#9CA3AF">checker, promo finder and a legal assistant</text>
+    <text xml:space="preserve" x="28" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#8B5CF6">44 of 45 planted errors caught</text>
+    <rect x="28" y="222" width="58.8" height="36" rx="18" fill="#111827" stroke="#1F2937"/><text x="57.4" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#F3F4F6">LLM</text><rect x="96.8" y="222" width="78.0" height="36" rx="18" fill="#111827" stroke="#1F2937"/><text x="135.8" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#F3F4F6">Evals</text><rect x="184.8" y="222" width="126.0" height="36" rx="18" fill="#111827" stroke="#1F2937"/><text x="247.8" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#F3F4F6">Guardrails</text>
+    <g>
+      <text x="528" y="246" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#8B5CF6">View repo</text>
+      <path d="M536 240 h14 m-6 -6 l6 6 l-6 6" fill="none" stroke="#8B5CF6" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <animateTransform attributeName="transform" type="translate" values="0 0;5 0;0 0" dur="1.4s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+</svg>

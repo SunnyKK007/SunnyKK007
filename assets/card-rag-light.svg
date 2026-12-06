@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="282" viewBox="0 0 580 282" role="img" aria-label="Auto-Agentic RAG: LangGraph agent that grades its sources, searches the web and checks for hallucinations">
+  <defs>
+    <linearGradient id="brag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E7490"/><stop offset="1" stop-color="#0E7490" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="bdrag" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0E7490"/><stop offset="0.35" stop-color="#D0D7DE"/>
+      <stop offset="0.65" stop-color="#D0D7DE"/><stop offset="1" stop-color="#0E7490"/>
+      <animateTransform attributeName="gradientTransform" type="rotate" values="0 0.5 0.5;360 0.5 0.5" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="shrag" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.35"/><stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clrag"><rect x="1" y="1" width="578" height="280" rx="18"/></clipPath>
+  </defs>
+  <g opacity="0">
+    <animate attributeName="opacity" from="0" to="1" begin="0.0s" dur="0.8s" fill="freeze"/>
+    <animateTransform attributeName="transform" type="translate" from="0 18" to="0 0" begin="0.0s" dur="0.8s" fill="freeze"/>
+    <rect x="1.5" y="1.5" width="577" height="279" rx="18" fill="#FFFFFF"/>
+    <rect x="1.5" y="1.5" width="577" height="279" rx="18" fill="url(#brag)" opacity="0.1"/>
+    <g clip-path="url(#clrag)">
+      <circle cx="377" cy="41" r="0.8" fill="#0E7490" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="8.8s" begin="1.4s" repeatCount="indefinite"/><animate attributeName="cy" values="41;7" dur="8.8s" begin="1.4s" repeatCount="indefinite"/></circle><circle cx="461" cy="105" r="1.8" fill="#0E7490" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="6.1s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="cy" values="105;69" dur="6.1s" begin="0.6s" repeatCount="indefinite"/></circle><circle cx="337" cy="65" r="1.2" fill="#0E7490" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="6.3s" begin="2.1s" repeatCount="indefinite"/><animate attributeName="cy" values="65;3" dur="6.3s" begin="2.1s" repeatCount="indefinite"/></circle><circle cx="454" cy="128" r="1.1" fill="#0E7490" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="7.0s" begin="2.4s" repeatCount="indefinite"/><animate attributeName="cy" values="128;60" dur="7.0s" begin="2.4s" repeatCount="indefinite"/></circle><circle cx="481" cy="48" r="0.9" fill="#0E7490" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="7.6s" begin="3.7s" repeatCount="indefinite"/><animate attributeName="cy" values="48;-1" dur="7.6s" begin="3.7s" repeatCount="indefinite"/></circle><circle cx="562" cy="123" r="0.9" fill="#0E7490" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="5.5s" begin="2.8s" repeatCount="indefinite"/><animate attributeName="cy" values="123;67" dur="5.5s" begin="2.8s" repeatCount="indefinite"/></circle><circle cx="446" cy="41" r="0.9" fill="#0E7490" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="6.9s" begin="3.8s" repeatCount="indefinite"/><animate attributeName="cy" values="41;-2" dur="6.9s" begin="3.8s" repeatCount="indefinite"/></circle><circle cx="412" cy="132" r="2.1" fill="#0E7490" opacity="0"><animate attributeName="opacity" values="0;0.6;0" dur="6.7s" begin="0.3s" repeatCount="indefinite"/><animate attributeName="cy" values="132;96" dur="6.7s" begin="0.3s" repeatCount="indefinite"/></circle>
+      <rect x="-200" y="-40" width="140" height="362" fill="url(#shrag)" transform="skewX(-20)">
+        <animate attributeName="x" values="-200;-200;780" keyTimes="0;0.6;1" dur="7s" begin="1.0s" repeatCount="indefinite"/>
+      </rect>
+    </g>
+    <rect x="1.5" y="1.5" width="577" height="279" rx="18" fill="none" stroke="url(#bdrag)" stroke-width="2.5"/>
+    <circle cx="42" cy="50" r="6" fill="none" stroke="#0E7490" stroke-width="2">
+      <animate attributeName="r" values="6;18" dur="2s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0" dur="2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="42" cy="50" r="7" fill="#0E7490"/>
+    <text x="68" y="59" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#1F2328">Auto-Agentic RAG</text>
+    <text x="28" y="112" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#59636E">LangGraph agent that grades its sources,</text><text x="28" y="142" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="21" fill="#59636E">searches the web and checks for hallucinations</text>
+    <text xml:space="preserve" x="28" y="192" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="20" font-weight="600" fill="#0E7490">Self-checking answers</text>
+    <rect x="28" y="222" width="116.39999999999999" height="36" rx="18" fill="#F6F8FA" stroke="#D0D7DE"/><text x="86.19999999999999" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#1F2328">LangGraph</text><rect x="154.39999999999998" y="222" width="87.6" height="36" rx="18" fill="#F6F8FA" stroke="#D0D7DE"/><text x="198.2" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#1F2328">Gemini</text><rect x="251.99999999999997" y="222" width="97.2" height="36" rx="18" fill="#F6F8FA" stroke="#D0D7DE"/><text x="300.59999999999997" y="246" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#1F2328">FastAPI</text>
+    <g>
+      <text x="528" y="246" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="600" fill="#0E7490">View repo</text>
+      <path d="M536 240 h14 m-6 -6 l6 6 l-6 6" fill="none" stroke="#0E7490" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <animateTransform attributeName="transform" type="translate" values="0 0;5 0;0 0" dur="1.4s" repeatCount="indefinite"/>
+      </path>
+    </g>
+  </g>
+</svg>
