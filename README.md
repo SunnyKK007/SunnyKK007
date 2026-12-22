@@ -1,69 +1,53 @@
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg"><img src="assets/header-light.svg" width="100%" alt="Sunny Kant Kumar: AI Engineer and product builder"/></picture>
+  <a href="https://sunny-kant-kumar.vercel.app/"><img src="assets/header.webp" width="100%" alt="Sunny Kant Kumar, B.Tech IIT Hyderabad 2027. I build AI products end to end, from the user's problem to a deployed system, with evaluations that prove it works."/></a>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sunny-singhal-59a42927b/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:itzsunnykumar007@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-7C3AED?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <a href="assets/Sunny_Kant_Kumar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-0E7490?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Resume"/></a>
+  <a href="https://sunny-kant-kumar.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-sunny--kant--kumar.vercel.app-1A2B7C?style=flat-square" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/sunny-singhal-59a42927b/"><img src="https://img.shields.io/badge/LinkedIn-Sunny%20Kant%20Kumar-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:bt23btech11024@iith.ac.in"><img src="https://img.shields.io/badge/Email-bt23btech11024%40iith.ac.in-1D2128?style=flat-square" alt="Email"/></a>
+  <a href="https://sunny-kant-kumar.vercel.app/Sunny_Kant_Kumar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-6E6B63?style=flat-square" alt="Resume"/></a>
 </p>
 
-I build AI products end to end, from the user's problem to a deployed system with evaluations and guardrails. Final-year B.Tech at **IIT Hyderabad** (Biotechnology and Bioinformatics, Minor in Economics, Class of 2027). In 2026 I was an **AI Developer Intern at 360 Technology Groups**, working on a 0-to-1 diabetes prevention product.
+Final-year B.Tech at **IIT Hyderabad** (Biotechnology and Bioinformatics, Minor in Economics). I like building the whole thing: understanding the problem, writing the system, and measuring whether it works.
 
-**Now building: [CiteProof](https://github.com/SunnyKK007/citeproof).** It checks whether the citations in a research draft are real, correct and not retracted, and whether each cited paper supports the claim. It is published on PyPI as [`citeproof-bio`](https://pypi.org/project/citeproof-bio/), rebuilds its retraction index every day, pairs a fine-tuned claim verifier with an LLM judge, and is running a public benchmark of how often chatbots invent references.
+- **Shipped:** as an AI Developer Intern at **360 Technology Group**, I helped build a diabetes-prevention platform from zero to one (React Native app, Next.js dietitian dashboard, FastAPI + PostgreSQL backend, AI coaching with a dietitian review step).
+- **Building now:** [**CiteProof**](https://github.com/SunnyKK007/citeproof), a reference checker for research papers. It checks each citation against PubMed, Crossref and Europe PMC, flags retracted papers, and is published on PyPI as [`citeproof-bio`](https://pypi.org/project/citeproof-bio/).
 
-**Built before:** a microdrama production toolkit, an invoice decision desk, an agentic RAG system and a semantic book recommender, most with live demos below.
+**See everything, with screenshots and a case study: [sunny-kant-kumar.vercel.app](https://sunny-kant-kumar.vercel.app/)**
 
-## Featured work
+## Selected work
 
 <p align="center">
-  <a href="https://github.com/SunnyKK007/citeproof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-citeproof-dark.svg"><img src="assets/card-citeproof-light.svg" width="99%" alt="CiteProof"/></picture></a>
+  <a href="https://github.com/SunnyKK007/citeproof"><img src="assets/card-citeproof.webp" width="49%" alt="CiteProof: 98.9% of flawed references caught, 461 automated tests"/></a>
+  <a href="https://github.com/SunnyKK007/KUKU"><img src="assets/card-microdrama.webp" width="49%" alt="Microdrama Toolkit: 44 of 45 planted errors caught, 106 of 108 checks passed"/></a>
 </p>
 <p align="center">
-  <a href="https://github.com/SunnyKK007/KUKU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kuku-dark.svg"><img src="assets/card-kuku-light.svg" width="49%" alt="Microdrama Toolkit"/></picture></a>
-  <a href="https://github.com/SunnyKK007/Invoice-Decision-Desk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-invoice-dark.svg"><img src="assets/card-invoice-light.svg" width="49%" alt="Invoice Decision Desk"/></picture></a>
-</p>
-<p align="center">
-  <a href="https://github.com/SunnyKK007/Auto-Agentic-Rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rag-dark.svg"><img src="assets/card-rag-light.svg" width="49%" alt="Auto-Agentic RAG"/></picture></a>
-  <a href="https://github.com/SunnyKK007/Semantic-Book-Recommender"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-booksense-dark.svg"><img src="assets/card-booksense-light.svg" width="49%" alt="BookSense"/></picture></a>
-</p>
-<p align="center">
-  <a href="https://github.com/SunnyKK007/Hangman"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-hangman-dark.svg"><img src="assets/card-hangman-light.svg" width="49%" alt="Hangman Solver"/></picture></a>
-  <a href="https://github.com/SunnyKK007/Zomato-Dataset-Analysis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-zomato-dark.svg"><img src="assets/card-zomato-light.svg" width="49%" alt="Zomato Market Analysis"/></picture></a>
+  <a href="https://github.com/SunnyKK007/Invoice-Decision-Desk"><img src="assets/card-invoice.webp" width="49%" alt="Invoice Decision Desk: 13 clear rules, 6 tricky test invoices"/></a>
+  <a href="https://github.com/SunnyKK007/Auto-Agentic-Rag"><img src="assets/card-rag.webp" width="49%" alt="Auto-Agentic RAG: 6-step LangGraph flow, 13 automated tests"/></a>
 </p>
 
-**Try them live:**
-[CiteProof on PyPI](https://pypi.org/project/citeproof-bio/) ·
-[Continuity Checker](https://continuitychecker.streamlit.app/) ·
-[Promo Finder](https://promofinder.streamlit.app/) ·
-[Nyay Saathi](https://ailawyerkuku.streamlit.app/) ·
-[Invoice Decision Desk](https://invoicedecisiondesk.vercel.app/) ·
-[Auto-Agentic RAG](https://auto-agentic-rag.vercel.app/) ·
-[BookSense](https://semantic-book-recommender-five.vercel.app/)
+| Project | What it does | Try it |
+|---|---|---|
+| [CiteProof](https://github.com/SunnyKK007/citeproof) | Finds fake, wrong or retracted references; a fine-tuned BioLinkBERT checks whether the paper supports the claim | [PyPI](https://pypi.org/project/citeproof-bio/) |
+| [Microdrama Toolkit](https://github.com/SunnyKK007/KUKU) | Continuity checker, promo-clip finder and a legal-help assistant that only cites verified law cards | [Continuity Checker](https://continuitychecker.streamlit.app/) |
+| [Invoice Decision Desk](https://github.com/SunnyKK007/Invoice-Decision-Desk) | Reads invoices with OCR, matches them to purchase orders and explains every decision | [Live app](https://invoicedecisiondesk.vercel.app/) |
+| [Auto-Agentic RAG](https://github.com/SunnyKK007/Auto-Agentic-Rag) | Answers from your own documents; grades its sources and checks its answers | [Live app](https://auto-agentic-rag.vercel.app/) |
 
-## How I build
+## More projects
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/how-i-build-dark.svg"><img src="assets/how-i-build-light.svg" width="100%" alt="User problem, ship small, test honestly, scale up"/></picture>
-</p>
+| Project | In one line | Result |
+|---|---|---|
+| [Hangman Solver](https://github.com/SunnyKK007/Hangman) | CNN + Transformer that plays Hangman without a word list | 63.5% wins |
+| [Cancer Subtype Classifier](https://github.com/SunnyKK007/gene-expression-ml) | Six models on four gene-expression datasets, tested to avoid inflated scores | 28 / 28 on a separate study |
+| [BookSense](https://github.com/SunnyKK007/Semantic-Book-Recommender) | Find books by mood in plain language | [Live](https://semantic-book-recommender-five.vercel.app/) |
+| [Restaurant Recommender](https://github.com/SunnyKK007/Restaurant-Recommender-System) | Keras model with learned city and cuisine embeddings | Deep learning |
+| [Zomato Market Analysis](https://github.com/SunnyKK007/Zomato-Dataset-Analysis) | Cleaned and analysed restaurant data in SQL Server | 9,551 rows |
 
-## Tools
+## What I work with
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=py,pytorch,tensorflow,sklearn,fastapi,react,nextjs,postgres,docker,git,linux,vercel&perline=12" alt="Tech stack"/>
-</p>
+- **AI and ML:** LLMs and RAG, LangGraph, evaluations, PyTorch, Hugging Face, fine-tuning a BERT model
+- **Engineering:** Python, FastAPI, React / Next.js, PostgreSQL, Docker, GitHub Actions
+- **Data:** SQL, DuckDB, data pipelines, scikit-learn, Pandas
 
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skills"/></picture>
-</p>
-
-- **AI and ML:** LLMs, RAG, AI agents, LangGraph, LLM-as-judge, fine-tuning, evaluations, embeddings, vector databases, Transformers, MCP
-- **Engineering:** Python, SQL, FastAPI, React, Next.js, PostgreSQL, Docker, GitHub Actions, PyPI packaging
-- **Data engineering:** DuckDB, Parquet, medallion pipelines, data quality checks
-- **Data and product:** Pandas, A/B testing, Tableau, Power BI, product discovery, KPI tracking
-
-Happy to talk about AI engineering and product roles from 2027: [LinkedIn](https://www.linkedin.com/in/sunny-singhal-59a42927b/) or [email](mailto:itzsunnykumar007@gmail.com).
-
-<p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Thanks for visiting"/></picture>
-</p>
+<p align="center"><sub>Graduating 2027 · Hyderabad, India · <a href="https://sunny-kant-kumar.vercel.app/">sunny-kant-kumar.vercel.app</a></sub></p>
