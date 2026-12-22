@@ -14,12 +14,17 @@
   <a href="https://sunny-kant-kumar.vercel.app/Sunny_Kant_Kumar_Resume.pdf"><img src="https://img.shields.io/badge/Resume-PDF-59636E?style=flat-square&logo=adobeacrobatreader&logoColor=white" alt="Resume"></a>
 </p>
 
+<p align="center">
+  <a href="https://sunny-kant-kumar.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" width="640" alt="Visit my portfolio: sunny-kant-kumar.vercel.app. Case studies, demos, resume."></picture></a>
+</p>
+
 ## About
 
 Final-year B.Tech at **IIT Hyderabad** (Biotechnology and Bioinformatics, Minor in Economics). I like owning the whole loop: understanding the problem, building the system, and measuring whether it works.
 
 - **Shipped:** AI Developer Intern at **360 Technology Group** (2026). Helped build a diabetes-prevention platform from zero to one: React Native patient app, Next.js dietitian dashboard, FastAPI + PostgreSQL backend, and AI coaching where a dietitian reviews every AI reply.
 - **Building now:** [**CiteProof**](https://github.com/SunnyKK007/citeproof), a reference checker for research papers, published on PyPI as [`citeproof-bio`](https://pypi.org/project/citeproof-bio/).
+- **Portfolio:** the full story, with case studies and live demos, is at **[sunny-kant-kumar.vercel.app](https://sunny-kant-kumar.vercel.app/)**.
 
 ## Featured projects
 
@@ -62,6 +67,10 @@ Final-year B.Tech at **IIT Hyderabad** (Biotechnology and Bioinformatics, Minor 
 - **Data:** SQL, DuckDB, data pipelines, scikit-learn, Pandas
 
 ---
+
+<p align="center">
+  <a href="https://sunny-kant-kumar.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" width="640" alt="Visit my portfolio: sunny-kant-kumar.vercel.app"></picture></a>
+</p>
 
 <p align="center">
   <sub>Graduating 2027 · Hyderabad, India · Full write-ups and case study at <a href="https://sunny-kant-kumar.vercel.app/">sunny-kant-kumar.vercel.app</a></sub>
