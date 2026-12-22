@@ -1,7 +1,7 @@
 <a href="https://sunny-kant-kumar.vercel.app/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-    <img src="assets/header-light.svg" width="100%" alt="Sunny Kant Kumar. AI engineering and product, B.Tech IIT Hyderabad 2027. I build AI products end to end, from the user's problem to a deployed system, with evaluations that prove it works.">
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-v2-dark.svg">
+    <img src="assets/header-v2-light.svg" width="100%" alt="Sunny Kant Kumar. AI engineering and product, B.Tech IIT Hyderabad 2027. I build AI products end to end, from the user's problem to a deployed system, with evaluations that prove it works.">
   </picture>
 </a>
 
@@ -28,8 +28,8 @@ Final-year B.Tech at **IIT Hyderabad** (Biotechnology and Bioinformatics, Minor 
 ## Featured projects
 
 <p align="center">
-  <a href="https://github.com/SunnyKK007/citeproof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-citeproof-dark.svg"><img src="assets/card-citeproof-light.svg" width="49%" alt="CiteProof: 98.9% of flawed references caught, 100 of 100 retracted papers caught, 461 tests"></picture></a>
-  <a href="https://github.com/SunnyKK007/KUKU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kuku-dark.svg"><img src="assets/card-kuku-light.svg" width="49%" alt="Microdrama Toolkit: 44 of 45 planted errors caught, 106 of 108 checks passed"></picture></a>
+  <a href="https://github.com/SunnyKK007/citeproof"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-citeproof-v2-dark.svg"><img src="assets/card-citeproof-v2-light.svg" width="49%" alt="CiteProof: 98.9% of flawed references caught, 100 of 100 retracted papers caught, 461 tests"></picture></a>
+  <a href="https://github.com/SunnyKK007/KUKU"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-kuku-v2-dark.svg"><img src="assets/card-kuku-v2-light.svg" width="49%" alt="Microdrama Toolkit: 44 of 45 planted errors caught, 106 of 108 checks passed"></picture></a>
 </p>
 
 <p align="center">
@@ -39,8 +39,8 @@ Final-year B.Tech at **IIT Hyderabad** (Biotechnology and Bioinformatics, Minor 
 </p>
 
 <p align="center">
-  <a href="https://github.com/SunnyKK007/Invoice-Decision-Desk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-invoice-dark.svg"><img src="assets/card-invoice-light.svg" width="49%" alt="Invoice Decision Desk: 13 clear rules, 6 tricky test invoices"></picture></a>
-  <a href="https://github.com/SunnyKK007/Auto-Agentic-Rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rag-dark.svg"><img src="assets/card-rag-light.svg" width="49%" alt="Auto-Agentic RAG: 6-step LangGraph flow, 13 automated tests"></picture></a>
+  <a href="https://github.com/SunnyKK007/Invoice-Decision-Desk"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-invoice-v2-dark.svg"><img src="assets/card-invoice-v2-light.svg" width="49%" alt="Invoice Decision Desk: 13 clear rules, 6 tricky test invoices"></picture></a>
+  <a href="https://github.com/SunnyKK007/Auto-Agentic-Rag"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-rag-v2-dark.svg"><img src="assets/card-rag-v2-light.svg" width="49%" alt="Auto-Agentic RAG: 6-step LangGraph flow, 13 automated tests"></picture></a>
 </p>
 
 <p align="center">
